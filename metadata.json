@@ -1,0 +1,6 @@
+{
+  "name": "Sleepy Pages",
+  "description": "A cozy bedtime journaling and daily reflection app for a peaceful transition into sleep.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
